@@ -1,6 +1,14 @@
 {
   "announcements": [
     {
+      "id": "ea3699e0-04d9-4ace-ae62-592cba9c0e9f",
+      "level": "warning",
+      "title": "距離 2027 還有 3天 😍",
+      "text": "",
+      "start": "2026-12-28T16:00:00.000Z",
+      "end": "2027-01-05T16:00:00.000Z"
+    },
+    {
       "id": "a6a36cd5-f062-40c8-90cc-2bf31d493085",
       "level": "info",
       "title": "距離 2027 還有 3天 😍",
