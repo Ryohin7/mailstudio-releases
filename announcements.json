@@ -1,5 +1,14 @@
 {
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "7adf0313-f934-4ab3-a2fe-b8c8b53bcaf2",
+      "level": "info",
+      "title": "距離 2027 年，還有 3 天！",
+      "text": "",
+      "start": "2026-12-28T16:00:00.000Z",
+      "end": "2026-12-29T16:00:00.000Z"
+    }
+  ],
   "snow": {
     "from": "2026-12-01",
     "to": "2027-01-05"
